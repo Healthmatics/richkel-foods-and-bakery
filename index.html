@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richkel Foods & Bakery - Fresh Cakes, Pastries & Food</title>
+    <meta name="description" content="Fresh cakes, pastries, and delicious food from Richkel Foods & Bakery">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="preloader-spinner"></div>
+        <p class="preloader-text">Richkel Foods & Bakery</p>
+    </div>
+
+    <div class="toast-container"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <div style="width:45px;height:45px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-weight:800;font-size:1.2rem;">R</div>
+                <span>Richkel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li>
+                    <a href="cart.html" class="nav-cart">
+                        <i class="fas fa-shopping-bag"></i>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cart.html"><i class="fas fa-shopping-bag"></i> Cart (0)</a>
+        <a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+        <a href="customer/register.html"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background:linear-gradient(135deg, rgba(62,37,16,0.85) 0%, rgba(93,58,26,0.70) 100%), url('assets/uploads/Slide1.JPG') center/cover no-repeat;">
+        <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-bread-slice"></i> Freshly Baked With Love</span>
+            <h1>Taste the <span class="highlight">Perfect</span> Blend of <span class="highlight">Flavor</span></h1>
+            <p>From custom cakes to freshly baked pastries, we bring warmth and sweetness to every occasion. Order online and we deliver to your doorstep.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary btn-lg">Explore Menu <i class="fas fa-arrow-right"></i></a>
+                <a href="contact.html" class="btn btn-outline btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card reveal stagger-1">
+                    <div class="feature-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Freshly Baked</h3>
+                    <p>All our products are baked fresh daily using premium ingredients</p>
+                </div>
+                <div class="feature-card reveal stagger-2">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and reliable delivery right to your doorstep</p>
+                </div>
+                <div class="feature-card reveal stagger-3">
+                    <div class="feature-icon"><i class="fas fa-star"></i></div>
+                    <h3>Premium Quality</h3>
+                    <p>We never compromise on quality and taste</p>
+                </div>
+                <div class="feature-card reveal stagger-4">
+                    <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>Best Prices</h3>
+                    <p>Enjoy delicious food at the most affordable prices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" style="background: var(--bg-warm);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Our Specialties</span>
+                <h2>Featured Products</h2>
+                <div class="section-divider"></div>
+                <p>Handpicked favorites that our customers love the most</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card reveal-scale stagger-1">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide2.JPG" alt="Chocolate Birthday Cake">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Chocolate Birthday Cake</h3>
+                        <p class="product-card-desc">Rich chocolate layer cake with chocolate frosting</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵15,000.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-scale stagger-2">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide3.JPG" alt="Vanilla Cream Cake">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Vanilla Cream Cake</h3>
+                        <p class="product-card-desc">Classic vanilla sponge with cream filling</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵12,000.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-scale stagger-3">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide4.JPG" alt="Red Velvet Cake">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Red Velvet Cake</h3>
+                        <p class="product-card-desc">Moist red velvet with cream cheese frosting</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵18,000.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-scale stagger-4">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide5.JPG" alt="Meat Pie">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Pastries</span>
+                        <h3 class="product-card-title">Meat Pie</h3>
+                        <p class="product-card-desc">Flaky pastry filled with seasoned meat and vegetables</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵5.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-scale stagger-5">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide6.JPG" alt="Doughnut">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Pastries</span>
+                        <h3 class="product-card-title">Doughnut</h3>
+                        <p class="product-card-desc">Glazed ring doughnut</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵3.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-scale stagger-6">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide7.JPG" alt="Small Chops Platter">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay">
+                            <a href="menu.html" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Small Chops</span>
+                        <h3 class="product-card-title">Assorted Small Chops Platter</h3>
+                        <p class="product-card-desc">Mix of spring rolls, samosa, puff puff, and more</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵50.00</span>
+                            <div class="product-card-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:40px;" class="reveal">
+                <a href="menu.html" class="btn btn-dark">View Full Menu <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal-left">
+                    <img src="assets/uploads/Slide5.JPG" alt="Richkel Foods & Bakery" style="width:100%;height:450px;object-fit:cover;border-radius:var(--radius-lg);">
+                    <div class="about-img-accent"></div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="subtitle">About Us</span>
+                    <h2>Baked with Passion, Served with Love</h2>
+                    <p>At Richkel Foods & Bakery, we believe every bite should be a moment of joy. Our journey started with a simple love for baking and has grown into a beloved bakery serving the community.</p>
+                    <p>We use only the finest ingredients, traditional recipes, and modern techniques to create baked goods that delight the senses and warm the heart.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <h3>500+</h3>
+                            <p><i class="fas fa-smile"></i> Happy Customers</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>50+</h3>
+                            <p><i class="fas fa-birthday-cake"></i> Products</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>3+</h3>
+                            <p><i class="fas fa-calendar-alt"></i> Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="section" style="background:var(--bg-warm);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Our Work</span>
+                <h2>Gallery</h2>
+                <div class="section-divider"></div>
+                <p>A glimpse into what we create every day</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:15px;" class="reveal">
+                <img src="assets/uploads/Slide8.JPG" alt="Gallery" style="width:100%;height:200px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide9.JPG" alt="Gallery" style="width:100%;height:200px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide10.JPG" alt="Gallery" style="width:100%;height:200px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide11.jpg" alt="Gallery" style="width:100%;height:200px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container reveal">
+            <h2>Ready to Satisfy Your Cravings?</h2>
+            <p>Order now and enjoy fresh, delicious food delivered right to your door</p>
+            <a href="menu.html" class="btn btn-primary btn-lg">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Richkel Foods & Bakery</h3>
+                    <p>Freshly baked goods and delicious meals crafted with love and the finest ingredients. Every bite tells our story of quality and passion.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Home</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Menu</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="menu.html"><i class="fas fa-birthday-cake" style="font-size:0.75rem;"></i> Cakes</a></li>
+                        <li><a href="menu.html"><i class="fas fa-cookie-bite" style="font-size:0.75rem;"></i> Pastries</a></li>
+                        <li><a href="menu.html"><i class="fas fa-bread-slice" style="font-size:0.75rem;"></i> Breads</a></li>
+                        <li><a href="menu.html"><i class="fas fa-drumstick-bite" style="font-size:0.75rem;"></i> Small Chops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--secondary);margin-right:8px;"></i> Ghana</li>
+                        <li><i class="fas fa-phone-alt" style="color:var(--secondary);margin-right:8px;"></i> +233 XX XXX XXXX</li>
+                        <li><i class="fas fa-envelope" style="color:var(--secondary);margin-right:8px;"></i> info@richkelfoodsbakery.com</li>
+                        <li><i class="fas fa-clock" style="color:var(--secondary);margin-right:8px;"></i> Mon - Sat: 8AM - 8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Richkel Foods & Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/233XXXXXXXXXX" target="_blank" class="whatsapp-float" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Richkel Foods & Bakery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="preloader"><div class="preloader-spinner"></div><p class="preloader-text">Richkel Foods & Bakery</p></div>
+    <div class="toast-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <div style="width:45px;height:45px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-weight:800;font-size:1.2rem;">R</div>
+                <span>Richkel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cart.html"><i class="fas fa-shopping-bag"></i> Cart (0)</a>
+        <a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </div>
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-envelope"></i> Contact Us</h1>
+            <p class="breadcrumb"><a href="index.html"><i class="fas fa-home"></i> Home</a> / Contact Us</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrap reveal-left">
+                    <h3><i class="fas fa-paper-plane"></i> Send Us a Message</h3>
+                    <p style="margin-bottom:25px;color:var(--text-light);">Have a question or special request? Drop us a message!</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name</label>
+                            <input type="text" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email Address</label>
+                            <input type="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone Number</label>
+                            <input type="tel" name="phone" placeholder="+233 XX XXX XXXX">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-tag"></i> Subject</label>
+                            <select name="subject">
+                                <option value="">Select a subject</option>
+                                <option value="order">Place an Order</option>
+                                <option value="catering">Catering Inquiry</option>
+                                <option value="custom">Custom Cake Request</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Message</label>
+                            <textarea name="message" required rows="5" placeholder="Tell us what you need..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info-wrap reveal-right">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Visit Us</h4>
+                        <p>Accra, Ghana</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <h4>Call Us</h4>
+                        <p><a href="tel:+233XXXXXXXXXX">+233 XX XXX XXXX</a></p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email Us</h4>
+                        <p><a href="mailto:info@richkelfoodsbakery.com">info@richkelfoodsbakery.com</a></p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+                        <h4>Business Hours</h4>
+                        <p>Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                    </div>
+                    <div class="contact-social">
+                        <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container reveal">
+            <h2><i class="fab fa-whatsapp"></i> Prefer to Chat?</h2>
+            <p>Message us directly on WhatsApp for quick responses</p>
+            <a href="https://wa.me/233XXXXXXXXXX" target="_blank" class="btn btn-primary btn-lg"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Richkel Foods & Bakery</h3>
+                    <p>Freshly baked goods and delicious meals crafted with love and the finest ingredients.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Home</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Menu</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="menu.html"><i class="fas fa-birthday-cake" style="font-size:0.75rem;"></i> Cakes</a></li>
+                        <li><a href="menu.html"><i class="fas fa-cookie-bite" style="font-size:0.75rem;"></i> Pastries</a></li>
+                        <li><a href="menu.html"><i class="fas fa-bread-slice" style="font-size:0.75rem;"></i> Breads</a></li>
+                        <li><a href="menu.html"><i class="fas fa-drumstick-bite" style="font-size:0.75rem;"></i> Small Chops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--secondary);margin-right:8px;"></i> Ghana</li>
+                        <li><i class="fas fa-phone-alt" style="color:var(--secondary);margin-right:8px;"></i> +233 XX XXX XXXX</li>
+                        <li><i class="fas fa-envelope" style="color:var(--secondary);margin-right:8px;"></i> info@richkelfoodsbakery.com</li>
+                        <li><i class="fas fa-clock" style="color:var(--secondary);margin-right:8px;"></i> Mon - Sat: 8AM - 8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Richkel Foods & Bakery. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/233XXXXXXXXXX" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

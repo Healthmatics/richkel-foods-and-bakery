@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Richkel Foods & Bakery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="preloader"><div class="preloader-spinner"></div><p class="preloader-text">Richkel Foods & Bakery</p></div>
+    <div class="toast-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <div style="width:45px;height:45px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-weight:800;font-size:1.2rem;">R</div>
+                <span>Richkel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cart.html"><i class="fas fa-shopping-bag"></i> Cart (0)</a>
+        <a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </div>
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-info-circle"></i> About Us</h1>
+            <p class="breadcrumb"><a href="index.html"><i class="fas fa-home"></i> Home</a> / About Us</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal-left">
+                    <img src="assets/uploads/Slide7.JPG" alt="Richkel Foods & Bakery" style="width:100%;height:450px;object-fit:cover;border-radius:var(--radius-lg);">
+                    <div class="about-img-accent"></div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="subtitle">Our Story</span>
+                    <h2>Baked with Passion, Served with Love</h2>
+                    <p>At Richkel Foods & Bakery, we believe every bite should be a moment of pure joy. Our journey began with a deep love for baking and a simple dream — to bring freshly baked, delicious treats to our community.</p>
+                    <p>From our kitchen to your table, we use only the finest ingredients, combining time-honored recipes with modern baking techniques. Every cake, pastry, and bread that leaves our bakery is crafted with care and attention to detail.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <h3>500+</h3>
+                            <p><i class="fas fa-smile"></i> Happy Customers</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>50+</h3>
+                            <p><i class="fas fa-birthday-cake"></i> Products</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>3+</h3>
+                            <p><i class="fas fa-calendar-alt"></i> Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background:var(--bg-warm);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Why Choose Us</span>
+                <h2>What Makes Us Special</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal stagger-1">
+                    <div class="feature-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Fresh Daily</h3>
+                    <p>All our products are baked fresh every single day. No stale goods, ever.</p>
+                </div>
+                <div class="feature-card reveal stagger-2">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Premium Ingredients</h3>
+                    <p>We source only the finest ingredients to ensure the best taste and quality.</p>
+                </div>
+                <div class="feature-card reveal stagger-3">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Made with Love</h3>
+                    <p>Every item is handcrafted with passion and care by our skilled bakers.</p>
+                </div>
+                <div class="feature-card reveal stagger-4">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh, delivered right to your doorstep in no time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Our Kitchen</span>
+                <h2>Gallery</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px;" class="reveal">
+                <img src="assets/uploads/Slide8.JPG" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide9.JPG" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide10.JPG" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide11.jpg" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide12.jpg" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                <img src="assets/uploads/Slide13.jpg" alt="Gallery" style="width:100%;height:250px;object-fit:cover;border-radius:var(--radius-md);transition:transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container reveal">
+            <h2>Ready to Taste the Difference?</h2>
+            <p>Order now and experience the Richkel difference</p>
+            <a href="menu.html" class="btn btn-primary btn-lg">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Richkel Foods & Bakery</h3>
+                    <p>Freshly baked goods and delicious meals crafted with love and the finest ingredients.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Home</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Menu</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="menu.html"><i class="fas fa-birthday-cake" style="font-size:0.75rem;"></i> Cakes</a></li>
+                        <li><a href="menu.html"><i class="fas fa-cookie-bite" style="font-size:0.75rem;"></i> Pastries</a></li>
+                        <li><a href="menu.html"><i class="fas fa-bread-slice" style="font-size:0.75rem;"></i> Breads</a></li>
+                        <li><a href="menu.html"><i class="fas fa-drumstick-bite" style="font-size:0.75rem;"></i> Small Chops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--secondary);margin-right:8px;"></i> Ghana</li>
+                        <li><i class="fas fa-phone-alt" style="color:var(--secondary);margin-right:8px;"></i> +233 XX XXX XXXX</li>
+                        <li><i class="fas fa-envelope" style="color:var(--secondary);margin-right:8px;"></i> info@richkelfoodsbakery.com</li>
+                        <li><i class="fas fa-clock" style="color:var(--secondary);margin-right:8px;"></i> Mon - Sat: 8AM - 8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Richkel Foods & Bakery. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/233XXXXXXXXXX" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

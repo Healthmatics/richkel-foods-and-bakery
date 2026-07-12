@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Richkel Foods & Bakery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="preloader"><div class="preloader-spinner"></div><p class="preloader-text">Richkel Foods & Bakery</p></div>
+    <div class="toast-container"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <div style="width:45px;height:45px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-weight:800;font-size:1.2rem;">R</div>
+                <span>Richkel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cart.html"><i class="fas fa-shopping-bag"></i> Cart (0)</a>
+        <a href="customer/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+        <a href="customer/register.html"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-utensils"></i> Our Menu</h1>
+            <p class="breadcrumb"><a href="index.html"><i class="fas fa-home"></i> Home</a> / Menu</p>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section">
+        <div class="container">
+            <!-- Category Tabs -->
+            <div class="reveal" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px;">
+                <button class="btn btn-sm btn-primary" style="border-radius:50px;" onclick="filterProducts('all')"><i class="fas fa-th"></i> All</button>
+                <button class="btn btn-sm" style="border-radius:50px;" onclick="filterProducts('cakes')">Cakes (3)</button>
+                <button class="btn btn-sm" style="border-radius:50px;" onclick="filterProducts('pastries')">Pastries (3)</button>
+                <button class="btn btn-sm" style="border-radius:50px;" onclick="filterProducts('breads')">Breads (2)</button>
+                <button class="btn btn-sm" style="border-radius:50px;" onclick="filterProducts('smallchops')">Small Chops (1)</button>
+                <button class="btn btn-sm" style="border-radius:50px;" onclick="filterProducts('beverages')">Beverages (1)</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Cakes -->
+                <div class="product-card reveal-scale" data-category="cakes">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide2.JPG" alt="Chocolate Birthday Cake">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Chocolate Birthday Cake</h3>
+                        <p class="product-card-desc">Rich chocolate layer cake with chocolate frosting</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵15,000.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale" data-category="cakes">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide3.JPG" alt="Vanilla Cream Cake">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Vanilla Cream Cake</h3>
+                        <p class="product-card-desc">Classic vanilla sponge with cream filling</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵12,000.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale" data-category="cakes">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide4.JPG" alt="Red Velvet Cake">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Cakes</span>
+                        <h3 class="product-card-title">Red Velvet Cake</h3>
+                        <p class="product-card-desc">Moist red velvet with cream cheese frosting</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵18,000.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="product-card reveal-scale" data-category="pastries">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide5.JPG" alt="Meat Pie">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Popular</span>
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Pastries</span>
+                        <h3 class="product-card-title">Meat Pie</h3>
+                        <p class="product-card-desc">Flaky pastry filled with seasoned meat and vegetables</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵5.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale" data-category="pastries">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide6.JPG" alt="Chicken Pie">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Pastries</span>
+                        <h3 class="product-card-title">Chicken Pie</h3>
+                        <p class="product-card-desc">Golden pastry with chicken filling</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵6.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale" data-category="pastries">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide7.JPG" alt="Doughnut">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Pastries</span>
+                        <h3 class="product-card-title">Doughnut</h3>
+                        <p class="product-card-desc">Glazed ring doughnut</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵3.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breads -->
+                <div class="product-card reveal-scale" data-category="breads">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide8.JPG" alt="Whole Wheat Bread">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Breads</span>
+                        <h3 class="product-card-title">Whole Wheat Bread</h3>
+                        <p class="product-card-desc">Healthy whole wheat loaf</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵15.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale" data-category="breads">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide9.JPG" alt="White Bread">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Breads</span>
+                        <h3 class="product-card-title">White Bread</h3>
+                        <p class="product-card-desc">Classic soft white bread loaf</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵12.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small Chops -->
+                <div class="product-card reveal-scale" data-category="smallchops">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide10.JPG" alt="Small Chops Platter">
+                        <span class="product-card-badge"><i class="fas fa-star"></i> Featured</span>
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Small Chops</span>
+                        <h3 class="product-card-title">Assorted Small Chops Platter</h3>
+                        <p class="product-card-desc">Mix of spring rolls, samosa, puff puff, and more</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵50.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="product-card reveal-scale" data-category="beverages">
+                    <div class="product-card-img">
+                        <img src="assets/uploads/Slide12.jpg" alt="Fresh Juice">
+                        <div class="product-card-overlay"><a href="#" class="btn btn-primary btn-sm">View Details</a></div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Beverages</span>
+                        <h3 class="product-card-title">Fresh Juice</h3>
+                        <p class="product-card-desc">Freshly squeezed fruit juice</p>
+                        <div class="product-card-footer">
+                            <span class="product-card-price">GH₵10.00</span>
+                            <button class="btn btn-cart btn-sm"><i class="fas fa-shopping-bag"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Richkel Foods & Bakery</h3>
+                    <p>Freshly baked goods and delicious meals crafted with love and the finest ingredients.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Home</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Menu</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="menu.html"><i class="fas fa-birthday-cake" style="font-size:0.75rem;"></i> Cakes</a></li>
+                        <li><a href="menu.html"><i class="fas fa-cookie-bite" style="font-size:0.75rem;"></i> Pastries</a></li>
+                        <li><a href="menu.html"><i class="fas fa-bread-slice" style="font-size:0.75rem;"></i> Breads</a></li>
+                        <li><a href="menu.html"><i class="fas fa-drumstick-bite" style="font-size:0.75rem;"></i> Small Chops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--secondary);margin-right:8px;"></i> Ghana</li>
+                        <li><i class="fas fa-phone-alt" style="color:var(--secondary);margin-right:8px;"></i> +233 XX XXX XXXX</li>
+                        <li><i class="fas fa-envelope" style="color:var(--secondary);margin-right:8px;"></i> info@richkelfoodsbakery.com</li>
+                        <li><i class="fas fa-clock" style="color:var(--secondary);margin-right:8px;"></i> Mon - Sat: 8AM - 8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Richkel Foods & Bakery. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/233XXXXXXXXXX" target="_blank" class="whatsapp-float" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+    function filterProducts(cat) {
+        var cards = document.querySelectorAll('.product-card');
+        cards.forEach(function(card) {
+            if (cat === 'all' || card.dataset.category === cat) {
+                card.style.display = '';
+                card.style.opacity = '1';
+                card.style.transform = 'scale(1)';
+            } else {
+                card.style.opacity = '0';
+                card.style.transform = 'scale(0.8)';
+                setTimeout(function() { card.style.display = 'none'; }, 300);
+            }
+        });
+        document.querySelectorAll('.btn-sm[style*="border-radius:50px"]').forEach(function(b) {
+            b.classList.remove('btn-primary');
+        });
+        event.target.classList.add('btn-primary');
+    }
+    </script>
+</body>
+</html>
